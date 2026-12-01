@@ -1,6 +1,6 @@
 # XOOL Penniless Agent — Bounty Report
 
-Updated: **2026-11-30 15:19 UTC**
+Updated: **2026-12-01 06:47 UTC**
 
 Mission: find the fastest credible route to the first **£1 actually received**.
 
@@ -8,26 +8,26 @@ Mission: find the fastest credible route to the first **£1 actually received**.
 
 | Score | Reward | Competition | Repository | Issue |
 |---:|---:|---:|---|---|
-| 170.0 | $10 | 0 comments | `ariahendrawan-sudo/project-a` | [Bounty Scout — 2026-11-30](https://github.com/ariahendrawan-sudo/project-a/issues/33) |
-| 170.0 | $25 | 0 comments | `Rohank143/BountyScout` | [🎯 Bounty Alert: 14 New Opportunityies found](https://github.com/Rohank143/BountyScout/issues/162) |
+| 162.0 | $0 | 0 comments | `Ikalus1988/MisakaNet` | [[Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6033) |
+| 162.0 | $0 | 0 comments | `Ikalus1988/MisakaNet` | [[Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6032) |
 | 162.0 | $0 | 0 comments | `Ikalus1988/MisakaNet` | [[Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/5985) |
-| 162.0 | $0 | 0 comments | `Ikalus1988/MisakaNet` | [[Bounty] Answer the 4 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/5984) |
-| 160.0 | $175 | 0 comments | `freedom-winds/BountyScout` | [🎯 Bounty Alert: 7 New Opportunityies found](https://github.com/freedom-winds/BountyScout/issues/1468) |
-| 160.0 | $175 | 0 comments | `dev-kp-eloper/BountyScout` | [🎯 Bounty Alert: 13 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1819) |
-| 160.0 | $220 | 0 comments | `dev-kp-eloper/BountyScout` | [🎯 Bounty Alert: 10 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1820) |
-| 154.0 | $220 | 0 comments | `Rohank143/BountyScout` | [🎯 Bounty Alert: 9 New Opportunityies found](https://github.com/Rohank143/BountyScout/issues/163) |
-| 150.0 | $100 | 2 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] Bounty program: community detection/DLP rules with corpus fixtures](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4400) |
 | 150.0 | $150 | 2 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] ($150) perf/fix: Verify zero-starvation write-response ordering across 8 interle](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4409) |
 | 150.0 | $250 | 2 comments | `limitlessprojects/Go-Hybrid` | [[wildcard] The expressiveness census: port real Go programs to .hy and count what Tier-0 forces you to rewrite](https://github.com/limitlessprojects/Go-Hybrid/issues/4739) |
 | 146.0 | $0 | 1 comments | `Ikalus1988/MisakaNet` | [[Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/5905) |
 | 146.0 | $0 | 1 comments | `Ikalus1988/MisakaNet` | [[Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/5904) |
 | 144.0 | $175 | 3 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS gra](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4410) |
-| 144.0 | $175 | 3 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] ci/plonk_kzg: Fix transcript chunk boundary check and grand-product coset shift ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4399) |
+| 140.0 | $0 | 2 comments | `Ikalus1988/MisakaNet` | [[Bounty] Answer the 4 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/5984) |
 | 140.0 | $0 | 2 comments | `Ikalus1988/MisakaNet` | [[Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/5849) |
 | 140.0 | $0 | 2 comments | `Ikalus1988/MisakaNet` | [[Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/5811) |
 | 140.0 | $0 | 2 comments | `Ikalus1988/MisakaNet` | [[Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/5808) |
 | 140.0 | $0 | 2 comments | `Ikalus1988/MisakaNet` | [[Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/5807) |
-| 140.0 | $0 | 2 comments | `Ikalus1988/MisakaNet` | [[Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/5806) |
+| 137.0 | unknown | 0 comments | `limitlessprojects/Go-Hybrid` | [[wildcard] Compile bounded-round recognizer interrogation policies instead of static probe packs](https://github.com/limitlessprojects/Go-Hybrid/issues/4966) |
+| 137.0 | unknown | 0 comments | `fitzss/valun-open` | [Bounty #1 (Drop 1): the 30-second stranger challenge - check a second-hand note, decide, file your receipt](https://github.com/fitzss/valun-open/issues/7) |
+| 137.0 | unknown | 0 comments | `relayhop/sn-monetization-runtime` | [[radar] SN open bounty 2026-11-30T07:58](https://github.com/relayhop/sn-monetization-runtime/issues/1449) |
+| 137.0 | unknown | 0 comments | `relayhop/sn-monetization-runtime` | [[radar] SN open bounty 2026-11-29T23:59](https://github.com/relayhop/sn-monetization-runtime/issues/1448) |
+| 137.0 | unknown | 0 comments | `relayhop/sn-monetization-runtime` | [[radar] SN open bounty 2026-11-29T17:41](https://github.com/relayhop/sn-monetization-runtime/issues/1447) |
+| 137.0 | unknown | 0 comments | `relayhop/sn-monetization-runtime` | [[radar] SN open bounty 2026-11-29T15:26](https://github.com/relayhop/sn-monetization-runtime/issues/1446) |
+| 137.0 | unknown | 0 comments | `odiseo159-beep/mergit-demo` | [Add explorerUrl: the GIWA explorer link for a tx, an address or a block](https://github.com/odiseo159-beep/mergit-demo/issues/63) |
 
 ## Agent decision rule
 
