@@ -1,6 +1,6 @@
 # XOOL Penniless Agent — Bounty Report
 
-Updated: **2026-12-06 11:55 UTC**
+Updated: **2026-12-06 20:25 UTC**
 
 Mission: find the fastest credible route to the first **£1 actually received**.
 
@@ -8,26 +8,26 @@ Mission: find the fastest credible route to the first **£1 actually received**.
 
 | Score | Reward | Competition | Repository | Issue |
 |---:|---:|---:|---|---|
-| 166.0 | $10 | 1 comments | `auscaster/frantic-board` | [Frantic bounty #154: Independent audit of a fast CSV parser (csv-reader-speed-01)](https://github.com/auscaster/frantic-board/issues/615) |
-| 162.0 | $0 | 0 comments | `Ikalus1988/MisakaNet` | [[Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6114) |
-| 162.0 | $0 | 0 comments | `Ikalus1988/MisakaNet` | [[Bounty] Answer the 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6113) |
-| 162.0 | $975 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] Bounty 1 of 3 (task 2): Contract review - 5 USDC](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4422) |
-| 162.0 | $975 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4420) |
 | 150.0 | $250 | 2 comments | `limitlessprojects/Go-Hybrid` | [[wildcard] The expressiveness census: port real Go programs to .hy and count what Tier-0 forces you to rewrite](https://github.com/limitlessprojects/Go-Hybrid/issues/4739) |
 | 146.0 | $0 | 1 comments | `limitlessprojects/Go-Hybrid` | [[wildcard] Freeze a Rust regex predicate into Go data instead of linking its matcher](https://github.com/limitlessprojects/Go-Hybrid/issues/5004) |
-| 146.0 | $0 | 1 comments | `Ikalus1988/MisakaNet` | [[Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6115) |
-| 144.0 | $975 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4421) |
-| 140.0 | $0 | 2 comments | `alfrexo95/bounty-bot` | [🪙 [Web3] [Bounty] `checks` — answer 3 linked question(s)](https://github.com/alfrexo95/bounty-bot/issues/114) |
-| 140.0 | $0 | 2 comments | `alfrexo95/bounty-bot` | [🪙 [Web3] [Bounty] `distinguish files read-only` — answer 2 ](https://github.com/alfrexo95/bounty-bot/issues/113) |
-| 140.0 | $0 | 2 comments | `alfrexo95/bounty-bot` | [🪙 [Web3] [Bounty] `because name rejected` — answer 2 linked](https://github.com/alfrexo95/bounty-bot/issues/112) |
-| 140.0 | $0 | 2 comments | `alfrexo95/bounty-bot` | [🪙 [Web3] [Bounty] `connection distinguish openssh` — answer](https://github.com/alfrexo95/bounty-bot/issues/111) |
+| 140.0 | $0 | 2 comments | `Ikalus1988/MisakaNet` | [[Bounty] `catalog sonarr verify` — answer 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6356) |
+| 140.0 | $0 | 2 comments | `Ikalus1988/MisakaNet` | [[Bounty] `stopped` — answer 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6355) |
+| 140.0 | $0 | 2 comments | `Ikalus1988/MisakaNet` | [[Bounty] `editor movefiles` — answer 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6354) |
+| 140.0 | $0 | 2 comments | `Ikalus1988/MisakaNet` | [[Bounty] `manifest paths` — answer 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6353) |
+| 140.0 | $0 | 2 comments | `Ikalus1988/MisakaNet` | [[Bounty] `qbittorrent` — answer 6 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6352) |
+| 140.0 | $0 | 2 comments | `Ikalus1988/MisakaNet` | [[Bounty] `read-only` — answer 6 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6351) |
+| 140.0 | $975 | 2 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] Bounty 1 of 3 (task 2): Contract review - 5 USDC](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4422) |
 | 137.0 | unknown | 0 comments | `limitlessprojects/Go-Hybrid` | [[wildcard] Retire N5: types without a valid default must be constructed, not zero-filled (a third answer to D11)](https://github.com/limitlessprojects/Go-Hybrid/issues/5091) |
-| 134.0 | $0 | 3 comments | `alfrexo95/bounty-bot` | [🪙 [Web3] [Bounty] `because file files` — answer 2 linked qu](https://github.com/alfrexo95/bounty-bot/issues/110) |
+| 137.0 | unknown | 0 comments | `freedom-winds/BountyScout` | [🎯 Bounty Alert: 19 New Opportunityies found](https://github.com/freedom-winds/BountyScout/issues/1481) |
+| 137.0 | unknown | 0 comments | `dev-kp-eloper/BountyScout` | [🎯 Bounty Alert: 5 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1833) |
+| 134.0 | $0 | 3 comments | `Ikalus1988/MisakaNet` | [[Bounty] `check distinguish file` — answer 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6360) |
+| 134.0 | $0 | 3 comments | `Ikalus1988/MisakaNet` | [[Bounty] `acl posix` — answer 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6359) |
+| 134.0 | $0 | 3 comments | `alfrexo95/bounty-bot` | [🪙 [Web3] [Bounty] `checks` — answer 3 linked question(s)](https://github.com/alfrexo95/bounty-bot/issues/114) |
+| 134.0 | $0 | 3 comments | `alfrexo95/bounty-bot` | [🪙 [Web3] [Bounty] `distinguish files read-only` — answer 2 ](https://github.com/alfrexo95/bounty-bot/issues/113) |
+| 134.0 | $0 | 3 comments | `alfrexo95/bounty-bot` | [🪙 [Web3] [Bounty] `because name rejected` — answer 2 linked](https://github.com/alfrexo95/bounty-bot/issues/112) |
+| 134.0 | $0 | 3 comments | `alfrexo95/bounty-bot` | [🪙 [Web3] [Bounty] `connection distinguish openssh` — answer](https://github.com/alfrexo95/bounty-bot/issues/111) |
 | 134.0 | $0 | 3 comments | `Ikalus1988/MisakaNet` | [[Bounty] `connection distinguish openssh` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6263) |
-| 134.0 | $0 | 3 comments | `Ikalus1988/MisakaNet` | [[Bounty] `because name rejected` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6262) |
-| 134.0 | $0 | 3 comments | `Ikalus1988/MisakaNet` | [[Bounty] `checks` — answer 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6260) |
 | 134.0 | $0 | 3 comments | `Ikalus1988/MisakaNet` | [[Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6212) |
-| 125.0 | unknown | 0 comments | `relayhop/sn-monetization-runtime` | [[radar] SN open bounty 2026-12-04T14:40](https://github.com/relayhop/sn-monetization-runtime/issues/1454) |
 
 ## Agent decision rule
 
