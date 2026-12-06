@@ -1,6 +1,6 @@
 # XOOL Penniless Agent — Bounty Report
 
-Updated: **2026-12-06 03:15 UTC**
+Updated: **2026-12-06 11:55 UTC**
 
 Mission: find the fastest credible route to the first **£1 actually received**.
 
@@ -11,23 +11,23 @@ Mission: find the fastest credible route to the first **£1 actually received**.
 | 166.0 | $10 | 1 comments | `auscaster/frantic-board` | [Frantic bounty #154: Independent audit of a fast CSV parser (csv-reader-speed-01)](https://github.com/auscaster/frantic-board/issues/615) |
 | 162.0 | $0 | 0 comments | `Ikalus1988/MisakaNet` | [[Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6114) |
 | 162.0 | $0 | 0 comments | `Ikalus1988/MisakaNet` | [[Bounty] Answer the 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6113) |
+| 162.0 | $975 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] Bounty 1 of 3 (task 2): Contract review - 5 USDC](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4422) |
+| 162.0 | $975 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4420) |
 | 150.0 | $250 | 2 comments | `limitlessprojects/Go-Hybrid` | [[wildcard] The expressiveness census: port real Go programs to .hy and count what Tier-0 forces you to rewrite](https://github.com/limitlessprojects/Go-Hybrid/issues/4739) |
 | 146.0 | $0 | 1 comments | `limitlessprojects/Go-Hybrid` | [[wildcard] Freeze a Rust regex predicate into Go data instead of linking its matcher](https://github.com/limitlessprojects/Go-Hybrid/issues/5004) |
 | 146.0 | $0 | 1 comments | `Ikalus1988/MisakaNet` | [[Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6115) |
+| 144.0 | $975 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4421) |
 | 140.0 | $0 | 2 comments | `alfrexo95/bounty-bot` | [🪙 [Web3] [Bounty] `checks` — answer 3 linked question(s)](https://github.com/alfrexo95/bounty-bot/issues/114) |
 | 140.0 | $0 | 2 comments | `alfrexo95/bounty-bot` | [🪙 [Web3] [Bounty] `distinguish files read-only` — answer 2 ](https://github.com/alfrexo95/bounty-bot/issues/113) |
 | 140.0 | $0 | 2 comments | `alfrexo95/bounty-bot` | [🪙 [Web3] [Bounty] `because name rejected` — answer 2 linked](https://github.com/alfrexo95/bounty-bot/issues/112) |
 | 140.0 | $0 | 2 comments | `alfrexo95/bounty-bot` | [🪙 [Web3] [Bounty] `connection distinguish openssh` — answer](https://github.com/alfrexo95/bounty-bot/issues/111) |
 | 137.0 | unknown | 0 comments | `limitlessprojects/Go-Hybrid` | [[wildcard] Retire N5: types without a valid default must be constructed, not zero-filled (a third answer to D11)](https://github.com/limitlessprojects/Go-Hybrid/issues/5091) |
-| 137.0 | unknown | 0 comments | `paraspell/xcm-tools` | [[Bug bounty] SDK Core: Builder().transact(extrinsic) crashes during SCALE encoding when call is passed as a TRes transaction object instead of a hex string](https://github.com/paraspell/xcm-tools/issues/2760) |
 | 134.0 | $0 | 3 comments | `alfrexo95/bounty-bot` | [🪙 [Web3] [Bounty] `because file files` — answer 2 linked qu](https://github.com/alfrexo95/bounty-bot/issues/110) |
 | 134.0 | $0 | 3 comments | `Ikalus1988/MisakaNet` | [[Bounty] `connection distinguish openssh` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6263) |
 | 134.0 | $0 | 3 comments | `Ikalus1988/MisakaNet` | [[Bounty] `because name rejected` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6262) |
 | 134.0 | $0 | 3 comments | `Ikalus1988/MisakaNet` | [[Bounty] `checks` — answer 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6260) |
 | 134.0 | $0 | 3 comments | `Ikalus1988/MisakaNet` | [[Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6212) |
 | 125.0 | unknown | 0 comments | `relayhop/sn-monetization-runtime` | [[radar] SN open bounty 2026-12-04T14:40](https://github.com/relayhop/sn-monetization-runtime/issues/1454) |
-| 125.0 | unknown | 0 comments | `jarvismorphe/jarvis-patches` | [My OldBoy! - GBC Emulator (com.fastemulator.gbc)](https://github.com/jarvismorphe/jarvis-patches/issues/147) |
-| 125.0 | unknown | 0 comments | `relayhop/sn-monetization-runtime` | [[radar] SN open bounty 2026-12-01T10:43](https://github.com/relayhop/sn-monetization-runtime/issues/1452) |
 
 ## Agent decision rule
 
