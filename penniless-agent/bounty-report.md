@@ -1,6 +1,6 @@
 # XOOL Penniless Agent — Bounty Report
 
-Updated: **2026-12-07 02:29 UTC**
+Updated: **2026-12-07 13:11 UTC**
 
 Mission: find the fastest credible route to the first **£1 actually received**.
 
@@ -23,11 +23,11 @@ Mission: find the fastest credible route to the first **£1 actually received**.
 | 140.0 | $0 | 2 comments | `Ikalus1988/MisakaNet` | [[Bounty] `read-only` — answer 6 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6351) |
 | 140.0 | $975 | 2 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] Bounty 1 of 3 (task 2): Contract review - 5 USDC](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4422) |
 | 137.0 | unknown | 0 comments | `limitlessprojects/Go-Hybrid` | [[wildcard] Retire N5: types without a valid default must be constructed, not zero-filled (a third answer to D11)](https://github.com/limitlessprojects/Go-Hybrid/issues/5091) |
-| 137.0 | unknown | 0 comments | `freedom-winds/BountyScout` | [🎯 Bounty Alert: 19 New Opportunityies found](https://github.com/freedom-winds/BountyScout/issues/1481) |
-| 137.0 | unknown | 0 comments | `dev-kp-eloper/BountyScout` | [🎯 Bounty Alert: 5 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1833) |
+| 137.0 | unknown | 0 comments | `freedom-winds/BountyScout` | [🎯 Bounty Alert: 17 New Opportunityies found](https://github.com/freedom-winds/BountyScout/issues/1483) |
+| 137.0 | unknown | 0 comments | `Rohank143/BountyScout` | [🎯 Bounty Alert: 14 New Opportunityies found](https://github.com/Rohank143/BountyScout/issues/177) |
+| 137.0 | unknown | 0 comments | `dev-kp-eloper/BountyScout` | [🎯 Bounty Alert: 14 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1835) |
 | 134.0 | $0 | 3 comments | `Ikalus1988/MisakaNet` | [[Bounty] `check distinguish file` — answer 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6360) |
 | 134.0 | $0 | 3 comments | `Ikalus1988/MisakaNet` | [[Bounty] `acl posix` — answer 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6359) |
-| 134.0 | $0 | 3 comments | `alfrexo95/bounty-bot` | [🪙 [Web3] [Bounty] `checks` — answer 3 linked question(s)](https://github.com/alfrexo95/bounty-bot/issues/114) |
 
 ## Agent decision rule
 
