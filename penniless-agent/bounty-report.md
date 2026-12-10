@@ -1,6 +1,6 @@
 # XOOL Penniless Agent — Bounty Report
 
-Updated: **2026-12-09 12:43 UTC**
+Updated: **2026-12-10 04:06 UTC**
 
 Mission: find the fastest credible route to the first **£1 actually received**.
 
@@ -8,26 +8,26 @@ Mission: find the fastest credible route to the first **£1 actually received**.
 
 | Score | Reward | Competition | Repository | Issue |
 |---:|---:|---:|---|---|
-| 162.0 | $0.5 | 0 comments | `superdupersimple/simple` | [ops: directory @bounty ($0.50) ≠ BOUNTY_WALLET_KEY payer (drained to $0.003)](https://github.com/superdupersimple/simple/issues/188) |
-| 148.0 | $25 | 1 comments | `dev-kp-eloper/BountyScout` | [🎯 Bounty Alert: 15 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1838) |
-| 148.0 | $50 | 1 comments | `Rohank143/BountyScout` | [🎯 Bounty Alert: 17 New Opportunityies found](https://github.com/Rohank143/BountyScout/issues/180) |
+| 162.0 | $0 | 0 comments | `Ikalus1988/MisakaNet` | [[Bounty] `returns supported url` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6561) |
+| 162.0 | $0 | 0 comments | `Ikalus1988/MisakaNet` | [[Bounty] `canonical path repository` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6560) |
+| 162.0 | $0 | 0 comments | `alfrexo95/bounty-bot` | [🪙 [Web3] [Bounty] `assistant home` — answer 3 linked questi](https://github.com/alfrexo95/bounty-bot/issues/131) |
+| 162.0 | $0 | 0 comments | `alfrexo95/bounty-bot` | [🪙 [Web3] [Bounty] `already files partial` — answer 2 linked](https://github.com/alfrexo95/bounty-bot/issues/130) |
+| 162.0 | $0 | 0 comments | `alfrexo95/bounty-bot` | [🪙 [Web3] [Bounty] `missing parsererror powershell` — answer](https://github.com/alfrexo95/bounty-bot/issues/129) |
+| 162.0 | $0 | 0 comments | `alfrexo95/bounty-bot` | [🪙 [Web3] [Bounty] `check openssh pinned` — answer 2 linked ](https://github.com/alfrexo95/bounty-bot/issues/128) |
+| 162.0 | $0 | 0 comments | `alfrexo95/bounty-bot` | [🪙 [Web3] [Bounty] `assistant home installed` — answer 2 lin](https://github.com/alfrexo95/bounty-bot/issues/127) |
+| 160.0 | $10 | 2 comments | `SmartTasksStudio/jarvis-bounty-test` | [word_count miscounts words with multiple spaces, tabs or newlines (bounty $10, test)](https://github.com/SmartTasksStudio/jarvis-bounty-test/issues/1) |
 | 146.0 | $0 | 1 comments | `limitlessprojects/Go-Hybrid` | [[wildcard] Freeze a Rust regex predicate into Go data instead of linking its matcher](https://github.com/limitlessprojects/Go-Hybrid/issues/5004) |
 | 146.0 | $0 | 1 comments | `Ikalus1988/MisakaNet` | [[Bounty] `mount volume` — answer 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6539) |
-| 146.0 | $0 | 1 comments | `alfrexo95/bounty-bot` | [🪙 [Web3] [Bounty] `hard media migration` — answer 2 linked ](https://github.com/alfrexo95/bounty-bot/issues/121) |
+| 144.0 | $100 | 1 comments | `Flame119052/tess` | [Check and hunt the Omarchy $100k HackerOne bounty program](https://github.com/Flame119052/tess/issues/79) |
 | 144.0 | $250 | 3 comments | `limitlessprojects/Go-Hybrid` | [[wildcard] The expressiveness census: port real Go programs to .hy and count what Tier-0 forces you to rewrite](https://github.com/limitlessprojects/Go-Hybrid/issues/4739) |
-| 140.0 | $0 | 2 comments | `Ikalus1988/MisakaNet` | [[Bounty] `offline operator qbittorrent` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6542) |
-| 140.0 | $0 | 2 comments | `alfrexo95/bounty-bot` | [🪙 [Web3] [Bounty] `failure report validation` — answer 2 li](https://github.com/alfrexo95/bounty-bot/issues/123) |
-| 140.0 | $0 | 2 comments | `alfrexo95/bounty-bot` | [🪙 [Web3] [Bounty] `cli pattern there` — answer 2 linked que](https://github.com/alfrexo95/bounty-bot/issues/122) |
-| 137.0 | unknown | 0 comments | `paraspell/xcm-tools` | [[Bug bounty] XCM SDK docs: dry-run examples still show pre-v14 output shape, dryRunError undocumented](https://github.com/paraspell/xcm-tools/issues/2791) |
-| 137.0 | unknown | 0 comments | `amirmomeni177/bounty-watch` | [Scope digest 2026-12-09: 9 changes across 7 bounty programs](https://github.com/amirmomeni177/bounty-watch/issues/92) |
-| 137.0 | unknown | 0 comments | `paraspell/xcm-tools` | [[Bug bounty] Asset-package docs import functions removed in v14 and list dead chain ComposableFinance](https://github.com/paraspell/xcm-tools/issues/2790) |
-| 137.0 | unknown | 0 comments | `paraspell/xcm-tools` | [[Bug bounty] XCM API docs batch-transfer example uses unsupported chain Moonriver, returns HTTP 500](https://github.com/paraspell/xcm-tools/issues/2789) |
-| 137.0 | unknown | 0 comments | `paraspell/xcm-tools` | [[Bug bounty] Supported chains page is out of sync with SDK/API (Centrifuge listed, HeimaPaseo para-id wrong, wrong chain names, missing chains)](https://github.com/paraspell/xcm-tools/issues/2788) |
-| 137.0 | unknown | 0 comments | `Rohank143/BountyScout` | [🎯 Bounty Alert: 12 New Opportunityies found](https://github.com/Rohank143/BountyScout/issues/181) |
-| 137.0 | unknown | 0 comments | `amirmomeni177/bounty-watch` | [Scope digest 2026-12-08: 15 changes across 12 bounty programs](https://github.com/amirmomeni177/bounty-watch/issues/89) |
-| 137.0 | unknown | 0 comments | `paraspell/xcm-tools` | [[Bug bounty] SDK Core: getTransferableAmount subtracts the existential deposit twice again for native assets when the fee is paid in another asset, and for native assets in currency arrays (regression of #2176)](https://github.com/paraspell/xcm-tools/issues/2783) |
-| 134.0 | $0 | 3 comments | `Ikalus1988/MisakaNet` | [[Bounty] `already files partial` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6541) |
-| 134.0 | $0 | 3 comments | `Ikalus1988/MisakaNet` | [[Bounty] `assistant home` — answer 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6540) |
+| 138.0 | $5 | 4 comments | `tenstorrent/tt-metal` | [[Bounty $5k] Multicore FP32 variance and standard deviation for wide tensors on Blackhole](https://github.com/tenstorrent/tt-metal/issues/69121) |
+| 137.0 | unknown | 0 comments | `fitzss/gitbills` | [[gb_mt_mcp_fuzz_parity] 1,000-case deterministic Node <-> Python 20-tool stdio MCP JSON-RPC parity & error-envelope fuzz suite (5 Credits)](https://github.com/fitzss/gitbills/issues/10) |
+| 137.0 | unknown | 0 comments | `fitzss/gitbills` | [[gb_mt_passport_cli] Add gitbills passport <login> CLI & stdio MCP tool for Contributor Credibility Shields (5 Credits)](https://github.com/fitzss/gitbills/issues/9) |
+| 137.0 | unknown | 0 comments | `fitzss/gitbills` | [[gb_mt_agents_md_vectors] Adversarial AGENTS.md policy parser & prompt-injection golden vector suite (Node + Python parity) (3 Credits)](https://github.com/fitzss/gitbills/issues/8) |
+| 137.0 | unknown | 0 comments | `fitzss/gitbills` | [[gb_mt_go_prove_runner] Add Go (*_test.go) fail-before / pass-after proof vectors & parity tests in gitbills prove (5 Credits)](https://github.com/fitzss/gitbills/issues/7) |
+| 137.0 | unknown | 0 comments | `SPLURT-Station/S.P.L.U.R.T-tg` | [[BOUNTY] Suggestion #1311](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1461) |
+| 137.0 | unknown | 0 comments | `Flame119052/tess` | [Use Bridgeguard attack classes as a checklist for the bounty harness](https://github.com/Flame119052/tess/issues/58) |
+| 134.0 | $0 | 3 comments | `Ikalus1988/MisakaNet` | [[Bounty] `offline operator qbittorrent` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6542) |
 
 ## Agent decision rule
 
