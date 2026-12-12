@@ -1,6 +1,6 @@
 # XOOL Penniless Agent — Bounty Report
 
-Updated: **2026-12-11 10:11 UTC**
+Updated: **2026-12-12 03:19 UTC**
 
 Mission: find the fastest credible route to the first **£1 actually received**.
 
@@ -16,18 +16,18 @@ Mission: find the fastest credible route to the first **£1 actually received**.
 | 162.0 | $0 | 0 comments | `alfrexo95/bounty-bot` | [🪙 [Web3] [Bounty] `missing parsererror powershell` — answer](https://github.com/alfrexo95/bounty-bot/issues/129) |
 | 162.0 | $0 | 0 comments | `alfrexo95/bounty-bot` | [🪙 [Web3] [Bounty] `check openssh pinned` — answer 2 linked ](https://github.com/alfrexo95/bounty-bot/issues/128) |
 | 162.0 | $0 | 0 comments | `alfrexo95/bounty-bot` | [🪙 [Web3] [Bounty] `assistant home installed` — answer 2 lin](https://github.com/alfrexo95/bounty-bot/issues/127) |
+| 162.0 | $1000 | 0 comments | `dev-kp-eloper/BountyScout` | [🎯 Bounty Alert: 16 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1843) |
 | 146.0 | $0 | 1 comments | `limitlessprojects/Go-Hybrid` | [[wildcard] Let Rust execute a fallible Hybrid query where its JSON document lives](https://github.com/limitlessprojects/Go-Hybrid/issues/5611) |
 | 146.0 | $0 | 1 comments | `limitlessprojects/Go-Hybrid` | [[wildcard] Freeze a Rust regex predicate into Go data instead of linking its matcher](https://github.com/limitlessprojects/Go-Hybrid/issues/5004) |
+| 146.0 | $0 | 1 comments | `Ikalus1988/MisakaNet` | [[Bounty] `alpine directories linux skillevaluator` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6624) |
 | 146.0 | $0 | 1 comments | `Ikalus1988/MisakaNet` | [[Bounty] `mount volume` — answer 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6539) |
 | 144.0 | $250 | 3 comments | `limitlessprojects/Go-Hybrid` | [[wildcard] The expressiveness census: port real Go programs to .hy and count what Tier-0 forces you to rewrite](https://github.com/limitlessprojects/Go-Hybrid/issues/4739) |
 | 142.0 | $3000 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4426) |
+| 140.0 | $0 | 2 comments | `Ikalus1988/MisakaNet` | [[Bounty] `assistant installed python` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6625) |
 | 138.0 | $5 | 4 comments | `tenstorrent/tt-metal` | [[Bounty $5k] Multicore FP32 variance and standard deviation for wide tensors on Blackhole](https://github.com/tenstorrent/tt-metal/issues/69121) |
-| 137.0 | unknown | 0 comments | `limitlessprojects/Go-Hybrid` | [[wildcard] Make cross-architecture integer parity a checked export contract](https://github.com/limitlessprojects/Go-Hybrid/issues/5630) |
 | 137.0 | unknown | 0 comments | `SPLURT-Station/S.P.L.U.R.T-tg` | [[BOUNTY] Suggestion #1311](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1461) |
-| 137.0 | unknown | 0 comments | `Rohank143/BountyScout` | [🎯 Bounty Alert: 7 New Opportunityies found](https://github.com/Rohank143/BountyScout/issues/184) |
-| 137.0 | unknown | 0 comments | `dev-kp-eloper/BountyScout` | [🎯 Bounty Alert: 7 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1842) |
+| 137.0 | unknown | 0 comments | `Rohank143/BountyScout` | [🎯 Bounty Alert: 16 New Opportunityies found](https://github.com/Rohank143/BountyScout/issues/185) |
 | 134.0 | $0 | 3 comments | `Ikalus1988/MisakaNet` | [[Bounty] `offline operator qbittorrent` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6542) |
-| 134.0 | $0 | 3 comments | `Ikalus1988/MisakaNet` | [[Bounty] `against export files verified` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6515) |
 
 ## Agent decision rule
 
