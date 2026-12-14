@@ -1,6 +1,6 @@
 # XOOL Penniless Agent — Bounty Report
 
-Updated: **2026-12-14 00:49 UTC**
+Updated: **2026-12-14 15:35 UTC**
 
 Mission: find the fastest credible route to the first **£1 actually received**.
 
@@ -8,7 +8,6 @@ Mission: find the fastest credible route to the first **£1 actually received**.
 
 | Score | Reward | Competition | Repository | Issue |
 |---:|---:|---:|---|---|
-| 172.0 | $85 | 0 comments | `freedom-winds/BountyScout` | [🎯 Bounty Alert: 12 New Opportunityies found](https://github.com/freedom-winds/BountyScout/issues/1494) |
 | 162.0 | $0 | 0 comments | `Ikalus1988/MisakaNet` | [[Bounty] answer 4 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6664) |
 | 162.0 | $0 | 0 comments | `alfrexo95/bounty-bot` | [🪙 [Web3] BOUNTY: End-to-end wrapper for one paid gateway to](https://github.com/alfrexo95/bounty-bot/issues/137) |
 | 162.0 | $0 | 0 comments | `bshelby88/raen-bounties` | [BOUNTY: End-to-end wrapper for one paid gateway tool (contract analysis / NFT intel / law lookup)](https://github.com/bshelby88/raen-bounties/issues/38) |
@@ -28,6 +27,7 @@ Mission: find the fastest credible route to the first **£1 actually received**.
 | 140.0 | $0 | 2 comments | `Ikalus1988/MisakaNet` | [[Bounty] `assistant installed python` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6625) |
 | 137.0 | unknown | 0 comments | `relayhop/sn-monetization-runtime` | [[radar] SN open bounty 2026-12-13T17:25](https://github.com/relayhop/sn-monetization-runtime/issues/1470) |
 | 137.0 | unknown | 0 comments | `SPLURT-Station/S.P.L.U.R.T-tg` | [[BOUNTY] Suggestion #1311](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1461) |
+| 137.0 | unknown | 0 comments | `paraspell/xcm-tools` | [[Bug bounty] XCM SDK (PAPI & Dedot): clone() and createApiForChain() drop hydrated _customCtx breaking custom-chain cross-chain queries](https://github.com/paraspell/xcm-tools/issues/2815) |
 
 ## Agent decision rule
 
