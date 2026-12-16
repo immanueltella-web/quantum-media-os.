@@ -1,6 +1,6 @@
 # XOOL Penniless Agent — Bounty Report
 
-Updated: **2026-12-16 17:55 UTC**
+Updated: **2026-12-16 23:59 UTC**
 
 Mission: find the fastest credible route to the first **£1 actually received**.
 
@@ -8,26 +8,26 @@ Mission: find the fastest credible route to the first **£1 actually received**.
 
 | Score | Reward | Competition | Repository | Issue |
 |---:|---:|---:|---|---|
-| 182.0 | $3 | 0 comments | `paraspell/xcm-tools` | [[Bug bounty] Mixed-reserve multi-asset transfer is not validated: one transfer type is applied to both assets, origin succeeds and both assets are trapped on the destination](https://github.com/paraspell/xcm-tools/issues/2835) |
-| 172.0 | $100 | 0 comments | `XHToken/Spark-X2.6` | [HER Hack-Astron #9 \| Spark × SkillHub Hardware Challenge｜硬件实战挑战赛](https://github.com/XHToken/Spark-X2.6/issues/39) |
-| 170.0 | $50 | 0 comments | `digitopia376-sketch/bounty-board` | [[BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duration drops the days (d) unit](https://github.com/digitopia376-sketch/bounty-board/issues/37) |
-| 162.0 | $0 | 0 comments | `Ikalus1988/MisakaNet` | [[Bounty] `argument rejected schema` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6777) |
-| 162.0 | $0 | 0 comments | `Ikalus1988/MisakaNet` | [[Bounty] `appropriate shell way` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6715) |
-| 162.0 | $0 | 0 comments | `Ikalus1988/MisakaNet` | [[Bounty] `blocked bypassing diagnostic` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6714) |
-| 162.0 | $0 | 0 comments | `alfrexo95/bounty-bot` | [🪙 [Web3] BOUNTY: End-to-end wrapper for one paid gateway to](https://github.com/alfrexo95/bounty-bot/issues/137) |
-| 162.0 | $0 | 0 comments | `bshelby88/raen-bounties` | [BOUNTY: End-to-end wrapper for one paid gateway tool (contract analysis / NFT intel / law lookup)](https://github.com/bshelby88/raen-bounties/issues/38) |
-| 162.0 | $0 | 0 comments | `bshelby88/raen-bounties` | [BOUNTY: Python x402 client for the MCP gateway paid tools/call (EIP-3009 -> real settle + tool result)](https://github.com/bshelby88/raen-bounties/issues/37) |
-| 162.0 | $925 | 0 comments | `alfrexo95/bounty-bot` | [🪙 [Web3] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#](https://github.com/alfrexo95/bounty-bot/issues/140) |
-| 162.0 | $925 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, accept, fina](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4432) |
-| 150.0 | $750 | 0 comments | `digitopia376-sketch/bounty-board` | [[BOUNTY $750] tenstorrent/tt-metal#64647 — [Bounty $750] Fix remaining sharded scale_mask_softmax mask handling issues](https://github.com/digitopia376-sketch/bounty-board/issues/40) |
-| 150.0 | $925 | 0 comments | `digitopia376-sketch/bounty-board` | [[BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4438 — [Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4431 — [Bounty] Bount](https://github.com/digitopia376-sketch/bounty-board/issues/21) |
-| 150.0 | $925 | 0 comments | `digitopia376-sketch/bounty-board` | [[BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4432 — [Bounty] Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, acc](https://github.com/digitopia376-sketch/bounty-board/issues/2) |
-| 150.0 | $925 | 0 comments | `digitopia376-sketch/bounty-board` | [[BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4433 — [Bounty] Bounty W1-1 (15 USDC): Read-only SIC task board](https://github.com/digitopia376-sketch/bounty-board/issues/1) |
-| 146.0 | $0 | 1 comments | `Ikalus1988/MisakaNet` | [[Bounty] `relevant returned search` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6716) |
-| 146.0 | $0 | 1 comments | `Ikalus1988/MisakaNet` | [[Bounty] `pattern powershell` — answer 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6713) |
-| 146.0 | $0 | 1 comments | `alfrexo95/bounty-bot` | [🪙 [Web3] BOUNTY: Audit the 402 challenge flow across all 6 ](https://github.com/alfrexo95/bounty-bot/issues/136) |
-| 146.0 | $925 | 1 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4431 — [Bounty] Bounty W1-3 (1](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4438) |
-| 144.0 | $100 | 1 comments | `digitopia376-sketch/bounty-board` | [[BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.transpose(x, -2, -1)` and `ttnn.bcast(..., BcastOpDi](https://github.com/digitopia376-sketch/bounty-board/issues/39) |
+| 182.0 | $50 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $50] digitopia376-sketch/bounty-board#37 — [BOUNTY $50] madin-ll/bounty-](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4472) |
+| 182.0 | $50 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duratio](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4449) |
+| 172.0 | $100 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $100] digitopia376-sketch/bounty-board#39 — [BOUNTY $100] tenstorrent/tt](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4474) |
+| 172.0 | $100 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.transpose](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4447) |
+| 170.0 | $50 | 0 comments | `saidanihocine063-lab/floky-board` | [[BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4481 — [Bounty] [BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: pars](https://github.com/saidanihocine063-lab/floky-board/issues/40) |
+| 170.0 | $50 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duratio](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4481) |
+| 162.0 | $300 | 0 comments | `freedom-winds/BountyScout` | [🎯 Bounty Alert: 30 New Opportunityies found](https://github.com/freedom-winds/BountyScout/issues/1499) |
+| 162.0 | $925 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $925] alfrexo95/bounty-bot#140 — 🪙 [Web3] [BOUNTY $925] zhangjiayang6835](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4476) |
+| 162.0 | $925 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] 🪙 [Web3] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4477) |
+| 162.0 | $925 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $925] digitopia376-sketch/bounty-board#21 — [BOUNTY $925] zhangjiayang68](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4466) |
+| 162.0 | $925 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $925] digitopia376-sketch/bounty-board#20 — [BOUNTY $925] zhangjiayang68](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4465) |
+| 162.0 | $925 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $925] digitopia376-sketch/bounty-board#19 — [BOUNTY $925] zhangjiayang68](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4464) |
+| 162.0 | $925 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $925] digitopia376-sketch/bounty-board#3 — [BOUNTY $925] zhangjiayang683](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4459) |
+| 162.0 | $925 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $925] digitopia376-sketch/bounty-board#2 — [BOUNTY $925] zhangjiayang683](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4458) |
+| 162.0 | $925 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $925] digitopia376-sketch/bounty-board#1 — [BOUNTY $925] zhangjiayang683](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4457) |
+| 162.0 | $925 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4432 — [Bounty] Bounty W1-2 (1](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4456) |
+| 162.0 | $925 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4433 — [Bounty] Bounty W1-1 (1](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4455) |
+| 162.0 | $925 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4431 — [Bounty] Bounty W1-3 (1](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4454) |
+| 160.0 | $100 | 0 comments | `saidanihocine063-lab/floky-board` | [[BOUNTY $100] zhangjiayang6835-cyber/bounty-plaza#4479 — [Bounty] [BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.](https://github.com/saidanihocine063-lab/floky-board/issues/42) |
+| 160.0 | $100 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.transpose](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4479) |
 
 ## Agent decision rule
 
