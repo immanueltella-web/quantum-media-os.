@@ -1,6 +1,6 @@
 # XOOL Penniless Agent — Bounty Report
 
-Updated: **2026-12-19 05:02 UTC**
+Updated: **2026-12-19 10:43 UTC**
 
 Mission: find the fastest credible route to the first **£1 actually received**.
 
@@ -10,24 +10,24 @@ Mission: find the fastest credible route to the first **£1 actually received**.
 |---:|---:|---:|---|---|
 | 182.0 | $50 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1575 — [BOUNTY][Docs] Configuration Guide (EN + zh-CN](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4500) |
 | 182.0 | $50 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $50] digitopia376-sketch/bounty-board#70 — [BOUNTY $50] NoFxAiOS/nofx#15](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4499) |
-| 172.0 | $70 | 0 comments | `Rohank143/BountyScout` | [🎯 Bounty Alert: 17 New Opportunityies found](https://github.com/Rohank143/BountyScout/issues/203) |
 | 172.0 | $100 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $100] zhangjiayang6835-cyber/bounty-plaza#4479 — [Bounty] [BOUNTY $100] ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4492) |
+| 172.0 | $100 | 0 comments | `Rohank143/BountyScout` | [🎯 Bounty Alert: 21 New Opportunityies found](https://github.com/Rohank143/BountyScout/issues/204) |
 | 172.0 | $150 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $150] digitopia376-sketch/bounty-board#65 — [BOUNTY $150] bad-antics/lat](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4486) |
 | 172.0 | $200 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $200] zhangjiayang6835-cyber/bounty-plaza#4488 — [Bounty] [BOUNTY $200] ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4505) |
 | 172.0 | $200 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $200] digitopia376-sketch/bounty-board#64 — [BOUNTY $200] bad-antics/lat](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4485) |
-| 172.0 | $200 | 0 comments | `dev-kp-eloper/BountyScout` | [🎯 Bounty Alert: 19 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1859) |
 | 170.0 | $50 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duratio](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4528) |
 | 166.0 | $50 | 1 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4515 — [Bounty] [BOUNTY $50] No](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4519) |
 | 166.0 | $50 | 1 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4500 — [Bounty] [BOUNTY $50] No](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4517) |
 | 166.0 | $50 | 1 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $50] digitopia376-sketch/bounty-board#73 — [BOUNTY $50] NoFxAiOS/nofx#15](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4514) |
 | 166.0 | $50 | 1 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4481 — [Bounty] [BOUNTY $50] ma](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4494) |
-| 162.0 | $0 | 0 comments | `Ikalus1988/MisakaNet` | [[Bounty] `native path supported there` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6861) |
 | 162.0 | $300 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4506) |
 | 162.0 | $300 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4504) |
 | 162.0 | $430 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $430] digitopia376-sketch/bounty-board#71 — [BOUNTY $430] adityasaxena15](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4497) |
 | 162.0 | $925 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4477 — [Bounty] 🪙 [Web3] [BOUN](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4491) |
 | 160.0 | $100 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.transpose](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4525) |
 | 156.0 | $150 | 1 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $150] zhangjiayang6835-cyber/bounty-plaza#4487 — [Bounty] [BOUNTY $150] ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4503) |
+| 154.0 | $50 | 1 comments | `Directcode2/floky-board` | [[BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duration drops the days (d) unit](https://github.com/Directcode2/floky-board/issues/111) |
+| 154.0 | $50 | 3 comments | `digitopia376-sketch/bounty-board` | [[BOUNTY $50] NoFxAiOS/nofx#1575 — [BOUNTY][Docs] Configuration Guide (EN + zh-CN) + https.md zh-CN translation — p](https://github.com/digitopia376-sketch/bounty-board/issues/70) |
 
 ## Agent decision rule
 
