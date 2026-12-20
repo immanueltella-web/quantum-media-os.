@@ -1,6 +1,6 @@
 # XOOL Penniless Agent — Bounty Report
 
-Updated: **2026-12-19 22:59 UTC**
+Updated: **2026-12-20 01:52 UTC**
 
 Mission: find the fastest credible route to the first **£1 actually received**.
 
@@ -9,6 +9,8 @@ Mission: find the fastest credible route to the first **£1 actually received**.
 | Score | Reward | Competition | Repository | Issue |
 |---:|---:|---:|---|---|
 | 182.0 | $1 | 0 comments | `paraspell/xcm-tools` | [[Bug bounty] Assets: compareLocations() rejects custom GeneralIndex strings with multiple thousands separators](https://github.com/paraspell/xcm-tools/issues/2853) |
+| 182.0 | $20 | 0 comments | `Rohank143/BountyScout` | [🎯 Bounty Alert: 19 New Opportunityies found](https://github.com/Rohank143/BountyScout/issues/208) |
+| 182.0 | $20 | 0 comments | `freedom-winds/BountyScout` | [🎯 Bounty Alert: 15 New Opportunityies found](https://github.com/freedom-winds/BountyScout/issues/1514) |
 | 182.0 | $50 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1575 — [BOUNTY][Docs] Configuration Guide (EN + zh-CN](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4500) |
 | 182.0 | $50 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $50] digitopia376-sketch/bounty-board#70 — [BOUNTY $50] NoFxAiOS/nofx#15](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4499) |
 | 170.0 | $50 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duratio](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4528) |
@@ -26,8 +28,6 @@ Mission: find the fastest credible route to the first **£1 actually received**.
 | 146.0 | $300 | 1 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4506) |
 | 146.0 | $300 | 1 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4504) |
 | 146.0 | $430 | 1 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $430] digitopia376-sketch/bounty-board#71 — [BOUNTY $430] adityasaxena15](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4497) |
-| 146.0 | $925 | 1 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4477 — [Bounty] 🪙 [Web3] [BOUN](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4491) |
-| 142.0 | $50 | 3 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1578 — [BOUNTY CLAIM] Proposal: weight Go package cov](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4515) |
 
 ## Agent decision rule
 
