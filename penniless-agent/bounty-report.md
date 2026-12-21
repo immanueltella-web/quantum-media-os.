@@ -1,6 +1,6 @@
 # XOOL Penniless Agent — Bounty Report
 
-Updated: **2026-12-21 02:00 UTC**
+Updated: **2026-12-21 08:48 UTC**
 
 Mission: find the fastest credible route to the first **£1 actually received**.
 
@@ -9,9 +9,8 @@ Mission: find the fastest credible route to the first **£1 actually received**.
 | Score | Reward | Competition | Repository | Issue |
 |---:|---:|---:|---|---|
 | 172.0 | $100 | 0 comments | `Rohank143/BountyScout` | [🎯 Bounty Alert: 7 New Opportunityies found](https://github.com/Rohank143/BountyScout/issues/213) |
-| 170.0 | $1 | 0 comments | `paraspell/xcm-tools` | [[Bug bounty] findAssetInfoOnDest returns null for Snowbridge when the origin asset is the local representation of an ERC-20 token](https://github.com/paraspell/xcm-tools/issues/2860) |
+| 172.0 | $250 | 0 comments | `dev-kp-eloper/BountyScout` | [🎯 Bounty Alert: 10 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1872) |
 | 166.0 | $50 | 1 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $50] digitopia376-sketch/bounty-board#73 — [BOUNTY $50] NoFxAiOS/nofx#15](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4514) |
-| 166.0 | $50 | 1 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1575 — [BOUNTY][Docs] Configuration Guide (EN + zh-CN](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4500) |
 | 162.0 | $875 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4536) |
 | 160.0 | $50 | 2 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4515 — [Bounty] [BOUNTY $50] No](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4519) |
 | 160.0 | $50 | 2 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4500 — [Bounty] [BOUNTY $50] No](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4517) |
@@ -28,6 +27,7 @@ Mission: find the fastest credible route to the first **£1 actually received**.
 | 142.0 | $50 | 3 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1578 — [BOUNTY CLAIM] Proposal: weight Go package cov](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4515) |
 | 142.0 | $5000 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $5000] digitopia376-sketch/bounty-board#69 — [BOUNTY $5000] dev-kp-elope](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4501) |
 | 138.0 | $100 | 2 comments | `Directcode2/floky-board` | [[BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.transpose(x, -2, -1)` and `ttnn.bcast(..., BcastOpDi](https://github.com/Directcode2/floky-board/issues/114) |
+| 137.0 | unknown | 0 comments | `relayhop/sn-monetization-runtime` | [[radar] SN open bounty 2026-12-21T08:45](https://github.com/relayhop/sn-monetization-runtime/issues/1485) |
 
 ## Agent decision rule
 
