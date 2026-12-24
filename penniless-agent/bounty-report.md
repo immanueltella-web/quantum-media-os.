@@ -1,6 +1,6 @@
 # XOOL Penniless Agent — Bounty Report
 
-Updated: **2026-12-24 17:14 UTC**
+Updated: **2026-12-24 21:59 UTC**
 
 Mission: find the fastest credible route to the first **£1 actually received**.
 
@@ -21,13 +21,13 @@ Mission: find the fastest credible route to the first **£1 actually received**.
 | 172.0 | $75 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $75] akash-network/website#1498 — [BOUNTY][Docs] Arabic (ar) deployment ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4554) |
 | 172.0 | $75 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $75] liana-banyan/librarian-mcp#62 — [BOUNTY][Docs] Arabic (ar) README (](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4552) |
 | 172.0 | $75 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $75] liana-banyan/librarian-mcp#61 — [BOUNTY][Docs] Simplified Chinese R](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4542) |
-| 172.0 | $100 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $100] firecrawl/firecrawl#6601 — [BOUNTY][Docs] Arabic README (README.ar](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4539) |
 | 172.0 | $150 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $150] NoFxAiOS/nofx#1735 — [BOUNTY][Docs] English guide: Paper Trading &](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4541) |
-| 172.0 | $175 | 0 comments | `dev-kp-eloper/BountyScout` | [🎯 Bounty Alert: 20 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1885) |
+| 170.0 | $7.47 | 0 comments | `digitopia376-sketch/bounty-board` | [[BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 — [Bug bounty] SDK (Dedot): Pendulum XCM assets (USDC, HDX, ...) fail with "invali](https://github.com/digitopia376-sketch/bounty-board/issues/115) |
 | 170.0 | $50 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $50] alfrexo95/bounty-bot#141 — 🪙 [Web3] [BOUNTY $50] bondprobe/bondprob](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4556) |
 | 170.0 | $50 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agent](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4557) |
-| 162.0 | $0 | 0 comments | `Rohank143/BountyScout` | [🎯 Bounty Alert: 13 New Opportunityies found](https://github.com/Rohank143/BountyScout/issues/226) |
-| 162.0 | $0 | 0 comments | `freedom-winds/BountyScout` | [🎯 Bounty Alert: 10 New Opportunityies found](https://github.com/freedom-winds/BountyScout/issues/1533) |
+| 154.0 | $50 | 1 comments | `Directcode2/floky-board` | [[BOUNTY $50] alfrexo95/bounty-bot#141 — 🪙 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty prop](https://github.com/Directcode2/floky-board/issues/117) |
+| 154.0 | $50 | 1 comments | `Directcode2/floky-board` | [[BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro](https://github.com/Directcode2/floky-board/issues/116) |
+| 140.0 | $0 | 2 comments | `Ikalus1988/MisakaNet` | [[Standing][Good first issue][$0] 接入文档核验：补齐 8 个 docs:null 客户端 /integrations/ 页（官方文档取证 · 长期开放）](https://github.com/Ikalus1988/MisakaNet/issues/6972) |
 
 ## Agent decision rule
 
