@@ -1,6 +1,6 @@
 # XOOL Penniless Agent — Bounty Report
 
-Updated: **2026-12-23 21:55 UTC**
+Updated: **2026-12-24 02:33 UTC**
 
 Mission: find the fastest credible route to the first **£1 actually received**.
 
@@ -8,6 +8,7 @@ Mission: find the fastest credible route to the first **£1 actually received**.
 
 | Score | Reward | Competition | Repository | Issue |
 |---:|---:|---:|---|---|
+| 182.0 | $50 | 0 comments | `alfrexo95/bounty-bot` | [🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro](https://github.com/alfrexo95/bounty-bot/issues/142) |
 | 182.0 | $50 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1743 — [BOUNTY][Docs] Italian (it) Getting Started + ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4553) |
 | 182.0 | $50 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $50] AI-WorkDeck/aiworkdeck#2593 — [BOUNTY][Docs] Arabic (ar) README (RE](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4551) |
 | 182.0 | $50 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $50] AI-WorkDeck/aiworkdeck#2591 — [BOUNTY][Docs] 日本語翻訳 docs/mcp-server.](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4550) |
@@ -27,7 +28,6 @@ Mission: find the fastest credible route to the first **£1 actually received**.
 | 172.0 | $75 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $75] akash-network/website#1498 — [BOUNTY][Docs] Arabic (ar) deployment ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4554) |
 | 172.0 | $75 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $75] liana-banyan/librarian-mcp#62 — [BOUNTY][Docs] Arabic (ar) README (](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4552) |
 | 172.0 | $75 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $75] liana-banyan/librarian-mcp#61 — [BOUNTY][Docs] Simplified Chinese R](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4542) |
-| 172.0 | $75 | 0 comments | `digitopia376-sketch/bounty-board` | [[BOUNTY $75] liana-banyan/librarian-mcp#61 — [BOUNTY][Docs] Simplified Chinese README (README.zh-CN.md) — $50 proposal](https://github.com/digitopia376-sketch/bounty-board/issues/94) |
 
 ## Agent decision rule
 
