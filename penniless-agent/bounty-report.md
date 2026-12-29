@@ -1,6 +1,6 @@
 # XOOL Penniless Agent — Bounty Report
 
-Updated: **2026-12-29 16:34 UTC**
+Updated: **2026-12-29 22:41 UTC**
 
 Mission: find the fastest credible route to the first **£1 actually received**.
 
@@ -8,8 +8,7 @@ Mission: find the fastest credible route to the first **£1 actually received**.
 
 | Score | Reward | Competition | Repository | Issue |
 |---:|---:|---:|---|---|
-| 182.0 | $8 | 0 comments | `gundarev/BountyScout` | [🎯 Bounty Alert: 13 New Opportunityies found](https://github.com/gundarev/BountyScout/issues/7) |
-| 172.0 | $175 | 0 comments | `gundarev/BountyScout` | [🎯 Bounty Alert: 14 New Opportunityies found](https://github.com/gundarev/BountyScout/issues/9) |
+| 182.0 | £1 | 0 comments | `gundarev/BountyScout` | [🎯 Bounty Alert: 14 New Opportunityies found](https://github.com/gundarev/BountyScout/issues/11) |
 | 170.0 | $25 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3283 — [bounty] stdlib.influx_line tutori](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4629) |
 | 170.0 | $25 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3169 — [bounty] leibniz-pi](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4613) |
 | 166.0 | $25 | 1 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3258 — [bounty] stdlib.csv tutorial — rep](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4636) |
@@ -28,6 +27,7 @@ Mission: find the fastest credible route to the first **£1 actually received**.
 | 148.0 | $25 | 2 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3294 — [bounty] Python port — ten-pin bow](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4626) |
 | 148.0 | $25 | 2 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3220 — [bounty] wheel-primes: Python-to-L](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4616) |
 | 144.0 | $250 | 1 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $250] bad-antics/lateralus-lang#3288 — [bounty] benchmark-ingest](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4628) |
+| 137.0 | unknown | 0 comments | `relayhop/sn-monetization-runtime` | [[radar] SN open bounty 2026-12-28T07:58](https://github.com/relayhop/sn-monetization-runtime/issues/1510) |
 
 ## Agent decision rule
 
