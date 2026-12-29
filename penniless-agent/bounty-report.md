@@ -1,6 +1,6 @@
 # XOOL Penniless Agent — Bounty Report
 
-Updated: **2026-12-29 01:04 UTC**
+Updated: **2026-12-29 08:17 UTC**
 
 Mission: find the fastest credible route to the first **£1 actually received**.
 
@@ -8,11 +8,12 @@ Mission: find the fastest credible route to the first **£1 actually received**.
 
 | Score | Reward | Competition | Repository | Issue |
 |---:|---:|---:|---|---|
-| 182.0 | $25 | 0 comments | `freedom-winds/BountyScout` | [🎯 Bounty Alert: 18 New Opportunityies found](https://github.com/freedom-winds/BountyScout/issues/1554) |
 | 170.0 | $25 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3283 — [bounty] stdlib.influx_line tutori](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4629) |
 | 170.0 | $25 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3169 — [bounty] leibniz-pi](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4613) |
 | 166.0 | $25 | 1 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3258 — [bounty] stdlib.csv tutorial — rep](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4636) |
 | 166.0 | $25 | 1 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3274 — [bounty] stdlib.csv tutorial — rec](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4632) |
+| 164.0 | $25 | 0 comments | `Rohank143/BountyScout` | [🎯 Bounty Alert: 10 New Opportunityies found](https://github.com/Rohank143/BountyScout/issues/245) |
+| 164.0 | $25 | 0 comments | `dev-kp-eloper/BountyScout` | [🎯 Bounty Alert: 10 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1903) |
 | 160.0 | $100 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $100] yuzzihe/tongxin-hotel-lock-integration#6 — [$50 bounty] Kamra + To](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4635) |
 | 160.0 | $100 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $100] yuzzihe/tongxin-hotel-lock-integration#7 — [$80 bounty] Kamra + To](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4627) |
 | 160.0 | $110 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $110] titantf/titan#4838 — Contract designer: "Untitled bounty", and the](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4624) |
@@ -22,7 +23,6 @@ Mission: find the fastest credible route to the first **£1 actually received**.
 | 154.0 | $25 | 1 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3275 — [bounty] Python port — detect repl](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4631) |
 | 154.0 | $25 | 1 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3293 — [bounty] Python port — shelf life ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4625) |
 | 154.0 | $25 | 1 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3214 — [bounty] dict_encoding tutorial - ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4617) |
-| 154.0 | $25 | 1 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3151 — [bounty] Python port — wait times ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4612) |
 | 148.0 | $25 | 2 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3259 — [bounty] Python port — find the sh](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4637) |
 | 148.0 | $25 | 2 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3268 — [bounty] Python port — detecting s](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4634) |
 | 148.0 | $25 | 2 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3294 — [bounty] Python port — ten-pin bow](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4626) |
