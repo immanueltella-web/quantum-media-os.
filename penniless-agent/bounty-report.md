@@ -1,6 +1,6 @@
 # XOOL Penniless Agent — Bounty Report
 
-Updated: **2026-12-30 03:29 UTC**
+Updated: **2026-12-30 11:49 UTC**
 
 Mission: find the fastest credible route to the first **£1 actually received**.
 
@@ -8,13 +8,10 @@ Mission: find the fastest credible route to the first **£1 actually received**.
 
 | Score | Reward | Competition | Repository | Issue |
 |---:|---:|---:|---|---|
-| 172.0 | $100 | 0 comments | `gundarev/BountyScout` | [🎯 Bounty Alert: 13 New Opportunityies found](https://github.com/gundarev/BountyScout/issues/21) |
-| 172.0 | $175 | 0 comments | `gundarev/BountyScout` | [🎯 Bounty Alert: 11 New Opportunityies found](https://github.com/gundarev/BountyScout/issues/20) |
+| 182.0 | $50 | 0 comments | `gundarev/BountyScout` | [🎯 Bounty Alert: 13 New Opportunityies found](https://github.com/gundarev/BountyScout/issues/33) |
 | 170.0 | $25 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3283 — [bounty] stdlib.influx_line tutori](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4629) |
 | 170.0 | $25 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3169 — [bounty] leibniz-pi](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4613) |
 | 166.0 | $25 | 1 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3274 — [bounty] stdlib.csv tutorial — rec](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4632) |
-| 162.0 | $0 | 0 comments | `Rohank143/BountyScout` | [🎯 Bounty Alert: 21 New Opportunityies found](https://github.com/Rohank143/BountyScout/issues/249) |
-| 162.0 | $0 | 0 comments | `dev-kp-eloper/BountyScout` | [🎯 Bounty Alert: 20 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1907) |
 | 160.0 | $25 | 2 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3258 — [bounty] stdlib.csv tutorial — rep](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4636) |
 | 160.0 | $110 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $110] titantf/titan#4838 — Contract designer: "Untitled bounty", and the](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4624) |
 | 160.0 | $200 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $200] NoFxAiOS/nofx#1831 — [BOUNTY提案]PR标题指南简体中文版($50)](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4619) |
@@ -27,7 +24,10 @@ Mission: find the fastest credible route to the first **£1 actually received**.
 | 148.0 | $25 | 2 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3268 — [bounty] Python port — detecting s](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4634) |
 | 148.0 | $25 | 2 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3294 — [bounty] Python port — ten-pin bow](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4626) |
 | 148.0 | $25 | 2 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3220 — [bounty] wheel-primes: Python-to-L](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4616) |
-| 146.0 | $0 | 1 comments | `zen8labs/Credenza` | [[Bounty $0] List GameCube .dol homebrew in the library](https://github.com/zen8labs/Credenza/issues/4) |
+| 144.0 | $100 | 1 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $100] yuzzihe/tongxin-hotel-lock-integration#6 — [$50 bounty] Kamra + To](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4635) |
+| 144.0 | $100 | 1 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $100] yuzzihe/tongxin-hotel-lock-integration#7 — [$80 bounty] Kamra + To](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4627) |
+| 144.0 | $250 | 1 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $250] bad-antics/lateralus-lang#3288 — [bounty] benchmark-ingest](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4628) |
+| 140.0 | $0 | 2 comments | `zen8labs/Credenza` | [[Bounty $0] List GameCube .dol homebrew in the library](https://github.com/zen8labs/Credenza/issues/4) |
 
 ## Agent decision rule
 
