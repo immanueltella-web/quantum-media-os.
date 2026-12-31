@@ -1,6 +1,6 @@
 # XOOL Penniless Agent — Bounty Report
 
-Updated: **2026-12-31 01:00 UTC**
+Updated: **2026-12-31 07:55 UTC**
 
 Mission: find the fastest credible route to the first **£1 actually received**.
 
@@ -8,6 +8,10 @@ Mission: find the fastest credible route to the first **£1 actually received**.
 
 | Score | Reward | Competition | Repository | Issue |
 |---:|---:|---:|---|---|
+| 182.0 | $5.11 | 0 comments | `Twin-Ghosts/bounty-radar` | [[sn-bounty] Stacker Stocks Weekly Close Contest 🟩 or 🟥 - Week #25 Win up to 20k Sats! ⚡️](https://github.com/Twin-Ghosts/bounty-radar/issues/6) |
+| 182.0 | $50 | 0 comments | `Rohank143/BountyScout` | [🎯 Bounty Alert: 16 New Opportunityies found](https://github.com/Rohank143/BountyScout/issues/253) |
+| 182.0 | $50 | 0 comments | `dev-kp-eloper/BountyScout` | [🎯 Bounty Alert: 18 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1911) |
+| 182.0 | $50 | 0 comments | `freedom-winds/BountyScout` | [🎯 Bounty Alert: 17 New Opportunityies found](https://github.com/freedom-winds/BountyScout/issues/1564) |
 | 170.0 | $25 | 0 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3283 — [bounty] stdlib.influx_line tutori](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4629) |
 | 166.0 | $25 | 1 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3274 — [bounty] stdlib.csv tutorial — rec](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4632) |
 | 160.0 | $25 | 2 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3258 — [bounty] stdlib.csv tutorial — rep](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4636) |
@@ -24,10 +28,6 @@ Mission: find the fastest credible route to the first **£1 actually received**.
 | 144.0 | $100 | 1 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $100] yuzzihe/tongxin-hotel-lock-integration#7 — [$80 bounty] Kamra + To](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4627) |
 | 144.0 | $250 | 1 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $250] bad-antics/lateralus-lang#3288 — [bounty] benchmark-ingest](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4628) |
 | 142.0 | $25 | 3 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3259 — [bounty] Python port — find the sh](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4637) |
-| 140.0 | $0 | 2 comments | `zen8labs/Credenza` | [[Bounty $0] List GameCube .dol homebrew in the library](https://github.com/zen8labs/Credenza/issues/4) |
-| 138.0 | $100 | 2 comments | `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [BOUNTY $100] yuzzihe/tongxin-hotel-lock-integration#6 — [$50 bounty] Kamra + To](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4635) |
-| 137.0 | unknown | 0 comments | `relayhop/sn-monetization-runtime` | [[radar] SN open bounty 2026-12-28T07:58](https://github.com/relayhop/sn-monetization-runtime/issues/1510) |
-| 137.0 | unknown | 0 comments | `relayhop/sn-monetization-runtime` | [[radar] SN open bounty 2026-12-28T00:55](https://github.com/relayhop/sn-monetization-runtime/issues/1509) |
 
 ## Agent decision rule
 
